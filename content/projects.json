@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "themis",
+    "title": "Themis",
+    "year": "2026",
+    "role": "Interface and integration",
+    "summary": "A SteelHacks XIII prototype that listens to simulated interrogation dialogue, flags potential rights-related concerns, and lets a reviewer inspect the evidence behind each alert.",
+    "tags": ["Hackathon", "Voice AI", "Interface", "Integration"],
+    "cover": "media/projects/themis/session-review.png",
+    "coverAlt": "Themis saved session review with a synthetic transcript and an evidence-linked concern",
+    "description": [
+      "Themis was built at SteelHacks XIII as a review tool for simulated interrogation dialogue. It captures a live session, highlights potential concerns such as pressure to confess or continued questioning after a request for counsel, and keeps the supporting quote next to each alert.",
+      "I worked on the user interface and on integrating each teammate's part: live capture, transcript review, spoken warnings, and the saved-session archive. The browser interface had to keep speaker roles readable, show uncertainty clearly, and stay usable when audio or analysis was running in mock mode.",
+      "Themis flags potential concerns for human review. It does not decide whether a legal violation occurred, and the demo uses synthetic dialogue."
+    ],
+    "highlights": [
+      "Connected live capture, transcript review, alerts, and session archives in one browser workflow",
+      "Kept concern explanations paired with the transcript quote that triggered them",
+      "Supported mock audio and analysis so the interface could be demonstrated without API keys"
+    ],
+    "links": [
+      { "label": "GitHub", "href": "https://github.com/Tim4769/SteelHacks-XIII" },
+      { "label": "Devpost", "href": "https://devpost.com/software/themis-pl9xyb" }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/projects/themis/interface-walkthrough.mp4",
+        "poster": "media/projects/themis/walkthrough-poster.jpg",
+        "caption": "Silent walkthrough of the live monitor and saved session review."
+      },
+      {
+        "type": "image",
+        "src": "media/projects/themis/live-monitor.png",
+        "alt": "Themis live interrogation monitor showing capture controls, a transcript, and an analysis result",
+        "caption": "Live monitor: capture, transcript, and evidence-linked analysis."
+      },
+      {
+        "type": "image",
+        "src": "media/projects/themis/session-review.png",
+        "alt": "Themis saved session review with search, transcript, and alert timeline",
+        "caption": "Saved session review: search, transcript filter, and alert timeline."
+      }
+    ]
+  }
+]

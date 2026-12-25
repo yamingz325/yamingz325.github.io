@@ -1,0 +1,24 @@
+{
+  "name": "Yaming Zheng",
+  "role": "Engineering student",
+  "affiliation": "Carnegie Mellon University",
+  "location": "Pittsburgh, PA",
+  "tagline": "I build the interfaces that hold an engineering system together.",
+  "intro": "I work on the screens, flows, and integration points that turn separate pieces of software into something a person can actually use.",
+  "about": [
+    "I am an engineering student at Carnegie Mellon University. I care about making technical systems readable: clear states, honest limits, and a path from live data to a decision.",
+    "At SteelHacks XIII I owned the interface and integration for Themis, connecting audio capture, analysis, spoken alerts, and session review into one browser workflow."
+  ],
+  "email": "",
+  "github": "https://github.com/yamingz325",
+  "links": [
+    { "label": "GitHub", "href": "https://github.com/yamingz325" }
+  ],
+  "skills": [
+    "Interface design",
+    "System integration",
+    "HTML, CSS, JavaScript",
+    "Python",
+    "Git and GitHub"
+  ]
+}

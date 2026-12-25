@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Engineering portfolio</title>
+    <meta name="description" content="Engineering portfolio of Yaming Zheng.">
+    <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" data-site-name>Portfolio</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap">
+        <p class="kicker">Engineering portfolio</p>
+        <h1 data-site-name>Portfolio</h1>
+        <p class="hero-role"><span data-role></span><span data-location></span></p>
+        <p class="hero-tagline" data-tagline></p>
+        <p class="hero-intro" data-intro></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">View work</a>
+          <a class="button button-secondary" href="#contact">Contact</a>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Selected work</h2>
+            <p class="section-note">Projects, images, and video</p>
+          </div>
+          <div class="project-list" data-projects></div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap about-grid">
+          <div>
+            <div class="section-head">
+              <h2>About</h2>
+            </div>
+            <div class="about-copy" data-about></div>
+          </div>
+          <div>
+            <div class="section-head">
+              <h2>Focus</h2>
+            </div>
+            <ul class="skill-list" data-skills></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap contact-grid">
+          <div>
+            <div class="section-head">
+              <h2>Contact</h2>
+            </div>
+            <p class="hero-intro">The fastest way to reach me is through the links here.</p>
+          </div>
+          <div class="contact-links" data-contacts></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span data-site-name></span> · Engineering portfolio
+      </div>
+    </footer>
+    <script src="js/site.js"></script>
+  </body>
+</html>
