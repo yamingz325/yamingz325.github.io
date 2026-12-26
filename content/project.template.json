@@ -1,0 +1,35 @@
+{
+  "slug": "my-new-project",
+  "title": "My New Project",
+  "year": "2026",
+  "role": "Your role",
+  "summary": "One or two sentences that appear on the home page.",
+  "tags": ["Tag one", "Tag two"],
+  "cover": "media/projects/my-new-project/cover.jpg",
+  "coverAlt": "Short description of the cover image",
+  "description": [
+    "First paragraph of the project description.",
+    "Second paragraph, if you need one."
+  ],
+  "highlights": [
+    "A concrete result or responsibility",
+    "Another concrete result or responsibility"
+  ],
+  "links": [
+    { "label": "GitHub", "href": "https://github.com/yamingz325/my-new-project" }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "media/projects/my-new-project/photo.jpg",
+      "alt": "What the photo shows",
+      "caption": "Optional caption"
+    },
+    {
+      "type": "video",
+      "src": "media/projects/my-new-project/demo.mp4",
+      "poster": "media/projects/my-new-project/cover.jpg",
+      "caption": "Optional caption"
+    }
+  ]
+}
