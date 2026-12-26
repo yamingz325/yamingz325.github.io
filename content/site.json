@@ -1,24 +1,31 @@
 {
   "name": "Yaming Zheng",
-  "role": "Engineering student",
+  "role": "Mechanical Engineering Class of 2030",
   "affiliation": "Carnegie Mellon University",
   "location": "Pittsburgh, PA",
   "tagline": "I build the interfaces that hold an engineering system together.",
   "intro": "I work on the screens, flows, and integration points that turn separate pieces of software into something a person can actually use.",
   "about": [
-    "I am an engineering student at Carnegie Mellon University. I care about making technical systems readable: clear states, honest limits, and a path from live data to a decision.",
+    "Hi! I am Yaming Zheng, a mechanical engineer with interest in product design, robotics, and automotives. Outside of class, I am a mechanical engineer at Carnegie Mellon Racing, where I lead the Perceptions Plate System in Driverless Mechanical.",
     "At SteelHacks XIII I owned the interface and integration for Themis, connecting audio capture, analysis, spoken alerts, and session review into one browser workflow."
   ],
-  "email": "",
+  "email": "yamingzheng@andrew.cmu.edu",
   "github": "https://github.com/yamingz325",
   "links": [
     { "label": "GitHub", "href": "https://github.com/yamingz325" }
   ],
   "skills": [
-    "Interface design",
-    "System integration",
-    "HTML, CSS, JavaScript",
-    "Python",
+    "3D Modeling",
+    "Python", 
+    "C++", 
+    "3D printing", 
+    "Laser cutting", 
+    "Water jetting",
+    "Arduino IDE", 
+    "SOLIDWORKS",
+    "Fusion360",
+    "Rapid Prototyping",
+    "Finite Element Analysis",
     "Git and GitHub"
   ]
 }
